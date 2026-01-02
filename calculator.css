@@ -1,0 +1,17 @@
+.text1 .h1 {
+    text-align: center;
+    font-size: 65px;
+}
+.text1 .p1 {
+    text-align: center;
+    font-size: 45px;
+}
+.text2 {
+    text-align: center;
+    padding-bottom: 30%;
+    height: auto;
+}
+.calculate {
+    background-color: blue;
+    color: white;
+}
